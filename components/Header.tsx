@@ -7,7 +7,8 @@ import { motion, useAnimation } from "framer-motion";
 import { useState, useEffect, useRef, useMemo } from "react";
 
 export default function Header() {
-  const pathname = usePathname();
+  // The static export adds a trailing slash ("/team/"); "/" stays as it is.
+  const pathname = usePathname().replace(/(.)\/$/, "$1");
   const isFlagshipActive = [
     "/flagship-events/summer-sprint",
     "/flagship-events/hello-world",

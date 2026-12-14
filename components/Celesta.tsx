@@ -4,11 +4,11 @@ import Image from "next/image";
 import ExploreButton from "./ExploreButton";
 
 const celestaImages = [
-  "/CELESTA/img1.png",
-  "/CELESTA/img2.png",
-  "/CELESTA/img3.png",
-  "/CELESTA/img4.png",
-  "/CELESTA/img5.png",
+  "/CELESTA/img1.webp",
+  "/CELESTA/img2.webp",
+  "/CELESTA/img3.webp",
+  "/CELESTA/img4.webp",
+  "/CELESTA/img5.webp",
 ];
 
 const Celesta = () => {
