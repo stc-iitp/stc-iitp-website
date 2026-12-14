@@ -6,11 +6,11 @@
 
 The official website of STC: its clubs, flagship events, Inter IIT results and team.
 
-[**Visit the website**](https://stc-iitp.vercel.app) · [Clubs](https://stc-iitp.vercel.app/clubs) · [Team](https://stc-iitp.vercel.app/team) · [Report a problem](https://github.com/stc-iitp/stc-iitp-website/issues)
+[**Visit the website**](https://stc.iitp.ac.in/) · [Clubs](https://stc.iitp.ac.in/clubs/) · [Team](https://stc.iitp.ac.in/team/) · [Report a problem](https://github.com/stc-iitp/stc-iitp-website/issues)
 
 [![Docker image](https://github.com/stc-iitp/stc-iitp-website/actions/workflows/docker-publish.yml/badge.svg?branch=Paarth)](https://github.com/stc-iitp/stc-iitp-website/actions/workflows/docker-publish.yml)
 
-<a href="https://stc-iitp.vercel.app"><img src="docs/screenshots/home.webp" alt="Home page with the Students Technical Council title over a video" width="100%"></a>
+<a href="https://stc.iitp.ac.in/"><img src="docs/screenshots/home.webp" alt="Home page with the Students Technical Council title over a video" width="100%"></a>
 
 </div>
 
@@ -18,22 +18,22 @@ The official website of STC: its clubs, flagship events, Inter IIT results and t
 
 | Clubs | Inter IIT Tech Meet |
 | :---: | :---: |
-| [![Clubs page](docs/screenshots/clubs.webp)](https://stc-iitp.vercel.app/clubs) | [![Inter IIT page](docs/screenshots/inter-iit.webp)](https://stc-iitp.vercel.app/inter-iit) |
+| [![Clubs page](docs/screenshots/clubs.webp)](https://stc.iitp.ac.in/clubs/) | [![Inter IIT page](docs/screenshots/inter-iit.webp)](https://stc.iitp.ac.in/inter-iit/) |
 | **Summer Sprint** | **Team** |
-| [![Summer Sprint page](docs/screenshots/summer-sprint.webp)](https://stc-iitp.vercel.app/flagship-events/summer-sprint) | [![Team page](docs/screenshots/team.webp)](https://stc-iitp.vercel.app/team) |
+| [![Summer Sprint page](docs/screenshots/summer-sprint.webp)](https://stc.iitp.ac.in/flagship-events/summer-sprint/) | [![Team page](docs/screenshots/team.webp)](https://stc.iitp.ac.in/team/) |
 
 ## What is on the site
 
 | Page | What it shows |
 | --- | --- |
-| [Home](https://stc-iitp.vercel.app) | About STC, OneIITP, CollabNest, ALLOC8, Celesta, and photos |
-| [Clubs](https://stc-iitp.vercel.app/clubs) | Every technical club, with its description, links and photo gallery |
-| [Inter IIT](https://stc-iitp.vercel.app/inter-iit) | IIT Patna's results at the Inter IIT Tech Meet, year by year |
-| [Summer Sprint](https://stc-iitp.vercel.app/flagship-events/summer-sprint) | The summer series of club competitions |
-| [Hello World](https://stc-iitp.vercel.app/flagship-events/hello-world) | Club introductions for each new batch |
-| [ICTC](https://stc-iitp.vercel.app/flagship-events/ictc) | The Intra College Technical Championship, its houses and leaderboard |
-| [Team](https://stc-iitp.vercel.app/team) | The council for each year since 2021-22 |
-| [Web dev team](https://stc-iitp.vercel.app/team/web-dev) | The people who build this site |
+| [Home](https://stc.iitp.ac.in/) | About STC, OneIITP, CollabNest, ALLOC8, Celesta, and photos |
+| [Clubs](https://stc.iitp.ac.in/clubs/) | Every technical club, with its description, links and photo gallery |
+| [Inter IIT](https://stc.iitp.ac.in/inter-iit/) | IIT Patna's results at the Inter IIT Tech Meet, year by year |
+| [Summer Sprint](https://stc.iitp.ac.in/flagship-events/summer-sprint/) | The summer series of club competitions |
+| [Hello World](https://stc.iitp.ac.in/flagship-events/hello-world/) | Club introductions for each new batch |
+| [ICTC](https://stc.iitp.ac.in/flagship-events/ictc/) | The Intra College Technical Championship, its houses and leaderboard |
+| [Team](https://stc.iitp.ac.in/team/) | The council for each year since 2021-22 |
+| [Web dev team](https://stc.iitp.ac.in/team/web-dev/) | The people who build this site |
 
 ## Built with
 
@@ -99,9 +99,11 @@ docs/         Screenshots used in this README
 
 Every push to `Paarth`, the default branch, does two things:
 
-1. **Vercel** builds and publishes <https://stc-iitp.vercel.app>.
-2. **GitHub Actions** builds a Docker image for the IIT Patna server and publishes it as
-   `ghcr.io/stc-iitp/stc-iitp-website:latest`. The server changes when the IIT Patna web team pulls the new image.
+1. **Vercel** updates the preview copy at <https://stc-iitp.vercel.app> by itself.
+2. **GitHub Actions** builds a Docker image and publishes it as `ghcr.io/stc-iitp/stc-iitp-website:latest`.
+
+The official site, <https://stc.iitp.ac.in>, runs that image. It changes only when the IIT Patna web team pulls the new
+version, so tell them after an important update.
 
 To run the image yourself, then open <http://localhost:8080>:
 
