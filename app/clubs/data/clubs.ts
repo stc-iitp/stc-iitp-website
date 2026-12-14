@@ -181,9 +181,9 @@ The club also organizes Vittarang, its annual finance fest, which attracts parti
       website: "https://mates-website-sandy.vercel.app/",
     },
     photos: [
-      "/clubs/photos/mate/mate-1.jpg",
-      "/clubs/photos/mate/mate-2.jpg",
-      "/clubs/photos/mate/mate-3.jpg",
+      "/clubs/photos/mate/mate-1.JPG",
+      "/clubs/photos/mate/mate-2.JPG",
+      "/clubs/photos/mate/mate-3.JPG",
       "/clubs/photos/mate/m-4.jpg",
       "/clubs/photos/mate/m-5.jpg",
     ],
